@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Thirty Days App</string>
+    <string name="app_title">30 Days of Wellness</string>
+    <string name="tip_image_desc">Image du conseil</string>
+</resources>
